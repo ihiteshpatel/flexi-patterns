@@ -1,11 +1,14 @@
 <?php
 /**
  * Plugin Name: Flexi Patterns
+ * Plugin URI: https://github.com/ihiteshpatel/flexi-patterns
  * Author: Hitesh
  * Author URI: https://profiles.wordpress.org/patelhitesh/
- * Version: 1.0.0
- * Description: Collection of patterns
- * Tags: patterns, plugin, custom
+ * Version: 1.0.1
+ * Description: A collection of ready-to-use block patterns for the WordPress block editor, including call to action, two columns, image-text alternator and home page layouts.
+ * Requires at least: 5.5
+ * Requires PHP: 7.0
+ * Tags: patterns, layouts, gutenberg
  * License: GNU General Public License v2 or later
  * License URI: http://gnu.org/licenses/gpl-2.0.html
  * Text Domain: flexi-patterns
@@ -17,7 +20,7 @@ if( ! defined( 'ABSPATH' ) ) exit;
 
 // Define plugin version.
 if( ! defined( 'FLEXI_PATTERNS_VERSION' ) ) {
-      define( 'FLEXI_PATTERNS_VERSION', '1.0.0' );
+      define( 'FLEXI_PATTERNS_VERSION', '1.0.1' );
 }
 
 // Define plugin dir path.
