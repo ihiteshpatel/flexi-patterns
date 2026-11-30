@@ -20,7 +20,7 @@ if( ! defined( 'ABSPATH' ) ) exit;
 
 // Define plugin version.
 if( ! defined( 'FLEXI_PATTERNS_VERSION' ) ) {
-      define( 'FLEXI_PATTERNS_VERSION', '1.0.1' );
+      define( 'FLEXI_PATTERNS_VERSION', '1.0.2' );
 }
 
 // Define plugin dir path.

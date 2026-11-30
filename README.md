@@ -2,9 +2,9 @@
 Contributors: patelhitesh
 Tags: patterns, layouts, gutenberg
 Requires at least: 5.5
-Tested up to: 7.0
+Tested up to: 7.1
 Requires PHP: 7.0
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPL-2.0+
 License URI: http://www.gnu.org/licenses/gpl-2.0.txt
 
@@ -62,6 +62,10 @@ A - Yes, Flexi Patterns is 100% free and open source under the GPL v2 or later l
 6. Two columns pattern.
 
 == Changelog ==
+= 1.0.2 - 11/30/2026 =
+
+* Tested up to WordPress 7.1.
+
 = 1.0.1 - 10/11/2026 =
 
 * Fix: Design issues across all patterns.
